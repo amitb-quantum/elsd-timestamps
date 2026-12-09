@@ -32,3 +32,18 @@ Written before the first main submission, before any execution, and before any
 access to a hardware result. No QPU time had been used for the M4-SQD milestone
 when this record was committed. The amendment changes no threshold, criterion or
 guard; §A5 of the amendment lists what remains unaltered.
+
+## Amendment 2
+
+Document:        ELSD_v6_M4_SQD_amendment_2.md
+SHA-256:         73fbbf5ff4ff2b868225094859b364c253bb5a1d72bdca4bbd20c711b5c79d53
+Private commit:  d249fac301a900bee314df081f490b1f2ee2828c
+Committed:       2026-12-08T21:47:25-08:00
+Signature:       G
+OpenTimestamps:  ELSD_v6_M4_SQD_amendment_2.md.ots (anchor pending)
+
+Written before the first main submission, before any execution, and before any
+access to a hardware result. Adds a decode-authentication control to the
+calibration job, after the verifier established that particle-number survival
+cannot authenticate bit ordering. Changes no threshold, criterion or guard;
+section B3 lists what remains unaltered.
