@@ -1,0 +1,20 @@
+# ELSD M4-SQD preregistration — timestamp record
+
+Document:        ELSD_v6_M4_SQD_preregistration.md (revision 5)
+SHA-256:         778df43471d4167155f13126171359223b0f6c45d84f20f0203183f3594af702
+Private commit:  58beb7eb6eb892fda3b5ad0bc96b728e284888b9
+Committed:       2026-12-08T19:49:40-08:00
+Signature:       G (SSH, verified locally)
+OpenTimestamps:  ELSD_v6_M4_SQD_preregistration.md.ots (verify with ots verify once anchored)
+
+Verifier reviews, hashed before this record was created:
+PREREG_REVIEW.md  8b0e102e38b2e8ebcb3e061db2a6a8e56a45dace0291da44f2a3c5a7810ba40c
+PREREG_REVIEW_CONFIRMATIONS.md  2e9449ca1b188f3020c77143812213e1c7d3af150cea36337a08f3b4b318a37e
+
+The preregistration is held privately. This record exists so its content can be
+checked against this hash if disclosed later. No QPU time had been used for the
+M4-SQD milestone when this record was committed.
+
+The .ots proof is pending anchoring, which may take a few hours. Run
+ots upgrade on the proof before citing it, and verify the upgraded proof
+against the original preregistration using ots verify.
