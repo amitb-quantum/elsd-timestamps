@@ -18,3 +18,17 @@ M4-SQD milestone when this record was committed.
 The .ots proof is pending anchoring, which may take a few hours. Run
 ots upgrade on the proof before citing it, and verify the upgraded proof
 against the original preregistration using ots verify.
+
+## Amendment 1
+
+Document:        ELSD_v6_M4_SQD_amendment_1.md
+SHA-256:         18b22806e8233f047ca7a396370d9b12955b71be0b5c31e3f62dc0955f644e2d
+Private commit:  5e93da2fedaeccd9e0bde589f2fb1bcc2be53974
+Committed:       2026-12-08T21:09:32-08:00
+Signature:       G
+OpenTimestamps:  ELSD_v6_M4_SQD_amendment_1.md.ots (anchor pending)
+
+Written before the first main submission, before any execution, and before any
+access to a hardware result. No QPU time had been used for the M4-SQD milestone
+when this record was committed. The amendment changes no threshold, criterion or
+guard; §A5 of the amendment lists what remains unaltered.
